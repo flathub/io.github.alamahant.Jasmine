@@ -60,7 +60,6 @@ modules:
       - -DFLATPAK_BUILD=ON
       - -DCMAKE_BUILD_TYPE=Release
     sources:
-      - type: git
-        url: https://github.com/alamahant/Jasmine.git
-        tag: v1.3.6
-        commit: 36839311c1d1db7063f6e3bddbc78576bf31b2ef
+      - type: archive
+        url: https://github.com/alamahant/Jasmine/archive/refs/tags/v1.3.6.tar.gz
+        sha256: dbd6d7bb373a4a9433a36c721480be99b15ad7f230463cd11b56a1e7b74f8944
